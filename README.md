@@ -662,5 +662,6 @@ See [LICENSE](LICENSE) for full terms.
 ---
 
 <p align="center">
-  Built with care by <a href="https://rightnow.ai">RightNow AI</a>
+  Part of the <a href="https://www.rightnowai.co/">RightNow AI</a> ecosystem.<br>
+  For the complete GPU development environment, see <a href="https://www.rightnowai.co/">RightNow Code Editor</a>.
 </p>

@@ -1,11 +1,14 @@
-# Publish to PyPI when a new release is created
+# Publish to PyPI
 name: Publish to PyPI
 
 on:
+  push:
+    tags:
+      - 'v*'  # Triggers on version tags like v0.1.0, v1.0.0
+
   release:
     types: [published]
 
-  # Allow manual trigger
   workflow_dispatch:
 
 jobs:

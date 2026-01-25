@@ -45,7 +45,7 @@ cloud = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/rightnow-ai/gpuci"
+Homepage = "https://www.rightnowai.co/"
 Documentation = "https://github.com/rightnow-ai/gpuci#readme"
 Repository = "https://github.com/rightnow-ai/gpuci"
 Issues = "https://github.com/rightnow-ai/gpuci/issues"
