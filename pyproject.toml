@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gpuci"
-version = "0.1.0"
+version = "0.1.1"
 description = "Test CUDA kernels across multiple GPUs via SSH"
 readme = "README.md"
 authors = [{name = "RightNow AI", email = "hello@rightnow.ai"}]
