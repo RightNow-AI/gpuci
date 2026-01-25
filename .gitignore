@@ -82,3 +82,4 @@ Thumbs.db
 gpuci.yml
 *.cu.out
 tmpclaude-*
+.claude/
