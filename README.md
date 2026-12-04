@@ -662,6 +662,5 @@ See [LICENSE](LICENSE) for full terms.
 ---
 
 <p align="center">
-  Part of the <a href="https://www.rightnowai.co/">RightNow AI</a> ecosystem.<br>
-  For the complete GPU development environment, see <a href="https://www.rightnowai.co/">RightNow Code Editor</a>.
+  Part of <a href="https://www.rightnowai.co/">RightNow AI</a>, a YC-backed GPU research lab.
 </p>
